@@ -1,5 +1,50 @@
 [
 	{
+		"id": "kitchen-control-panel",
+		"title": "Kitchen Control Panel",
+		"description": "ESP32 home-automation panel in a handmade wooden box: OLED clock with live garden temperature/humidity over MQTT, four illuminated buttons that toggle the garden relays (blinking until the relay confirms), a speaker with a tiny MQTT sound DSL, plus Whack-a-Mole, Simon Says and a cooking timer.",
+		"images": [
+			"/images/electronics/kitchen-panel.webp",
+			"/images/electronics/kitchen-panel-inside.webp"
+		],
+		"tags": [
+			"homeiot",
+			"esp32"
+		],
+		"created": "2026-06-29",
+		"link": ""
+	},
+	{
+		"id": "garden-node",
+		"title": "Garden Weather & Relay Node",
+		"description": "Outdoor ESP8266 node that is both weather station and garden controller: AHT20, BMP280 and VEML7700 sensors publish temperature, humidity, pressure and light every minute, while four relays switch the garden spotlight, lamps, gazebo and waterfall. Home Assistant MQTT auto-discovery and OTA updates.",
+		"images": [
+			"/images/electronics/garden-node.webp",
+			"/images/electronics/garden-node-relays.webp",
+			"/images/electronics/garden-node-sockets.webp"
+		],
+		"tags": [
+			"homeiot",
+			"esp8266"
+		],
+		"created": "2026-07-26",
+		"link": ""
+	},
+	{
+		"id": "plant-waterer",
+		"title": "Plant Waterer",
+		"description": "Battery-powered ESP32-C3 plant waterer: a capacitive soil-moisture sensor is calibrated to 0-100% and published over MQTT, and when the soil drops below 50% a small pump waters the plant for a second via a MOSFET.",
+		"images": [
+			"/images/electronics/plant-waterer.webp"
+		],
+		"tags": [
+			"homeiot",
+			"esp32c3"
+		],
+		"created": "2026-07-24",
+		"link": ""
+	},
+	{
 		"id": "electronics-1786567842834",
 		"title": "Doorbell",
 		"description": "Small circuit to connect our 9V AC doorbell to wifi (MQTT)",
