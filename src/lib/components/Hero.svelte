@@ -1,5 +1,7 @@
 <script lang="ts">
-	import { GITHUB, LINKEDIN } from '$lib/constants';
+	import { CURRENT_LOCATION, GITHUB, LINKEDIN, getAge } from '$lib/constants';
+
+	const age = getAge();
 </script>
 
 <section
@@ -25,7 +27,7 @@
 							<span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
 						</span>
 						<span class="text-[9px] font-bold tracking-widest text-emerald-400/80 uppercase">
-							Currently in The Netherlands
+							Currently in {CURRENT_LOCATION}
 						</span>
 					</div>
 
@@ -130,7 +132,7 @@
 							class="flex items-center gap-2 rounded-full border border-white/10 border-l-emerald-500/50 bg-black/40 px-3 py-1.5 text-[9px] font-medium text-white shadow-xl backdrop-blur-xl transition-colors hover:bg-emerald-500 hover:text-black md:px-4 md:py-2 md:text-[10px]"
 						>
 							<span>🎉</span>
-							22 Years old
+							{age} Years old
 						</div>
 						<div
 							class="flex translate-x-4 items-center gap-2 rounded-full border border-white/10 border-l-emerald-500/50 bg-black/40 px-3 py-1.5 text-[9px] font-medium text-white shadow-xl backdrop-blur-xl transition-colors hover:bg-emerald-500 hover:text-black md:px-4 md:py-2 md:text-[10px]"

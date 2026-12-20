@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { CURRENT_LOCATION_COORDS } from '$lib/constants';
 </script>
 
 <section id="about" class="relative overflow-hidden border-t border-white/5 px-6 py-20 md:py-32">
@@ -53,7 +54,7 @@
 							</span>
 						</div>
 						<span class="text-[9px] font-bold tracking-[0.2em] text-gray-600 uppercase">
-							NL / 51.4416° N
+							{CURRENT_LOCATION_COORDS}
 						</span>
 					</div>
 				</div>

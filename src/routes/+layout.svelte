@@ -1,12 +1,12 @@
 <script lang="ts">
 	import './layout.css';
+	import { getAge } from '$lib/constants';
 
 	let { children } = $props();
 
 	const SITE_URL = 'https://martvenck.com';
-	const TITLE = "Mart Venck — Full-Stack Developer & Creative Technologist";
-	const DESCRIPTION =
-		'Mart Venck is a 22-year-old full-stack developer from the Netherlands building quality software, exploring AI, and travelling the world. Rust, SvelteKit, TypeScript.';
+	const TITLE = 'Mart Venck — Full-Stack Developer & Creative Technologist';
+	const DESCRIPTION = `Mart Venck is a ${getAge()}-year-old full-stack developer from the Netherlands building quality software, exploring AI, and travelling the world. Rust, SvelteKit, TypeScript.`;
 	const OG_IMAGE = `${SITE_URL}/og-image.png`;
 </script>
 
