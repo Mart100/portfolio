@@ -42,20 +42,6 @@
 			"esp32c3"
 		],
 		"created": "2026-07-24",
-		"link": ""
-	},
-	{
-		"id": "electronics-1786567842834",
-		"title": "Doorbell",
-		"description": "Small circuit to connect our 9V AC doorbell to wifi (MQTT)",
-		"images": [
-			"https://assets.martvenck.com/portfolio/electronics/webp/20260308_170202-a50da4d7.webp",
-			"https://assets.martvenck.com/portfolio/electronics/webp/20260308_170226-1acd4b68.webp"
-		],
-		"tags": [
-			"homeiot"
-		],
-		"created": "2026-04-08",
 		"link": "",
 		"circuit": {
 			"cols": 20,
@@ -554,6 +540,343 @@
 						"y": 10
 					},
 					"color": "#e03030"
+				}
+			]
+		}
+	},
+	{
+		"id": "electronics-1786567842834",
+		"title": "Doorbell",
+		"description": "Small circuit to connect our 9V AC doorbell to wifi (MQTT)",
+		"images": [
+			"https://assets.martvenck.com/portfolio/electronics/webp/20260308_170202-a50da4d7.webp",
+			"https://assets.martvenck.com/portfolio/electronics/webp/20260308_170226-1acd4b68.webp"
+		],
+		"tags": [
+			"homeiot"
+		],
+		"created": "2026-04-08",
+		"link": "",
+		"circuit": {
+			"cols": 27,
+			"components": [
+				{
+					"id": "3d19fc32-cb68-4f14-80b0-8ff881881371",
+					"rotation": 180,
+					"type": "optocoupler",
+					"values": {
+						"label": "OC1",
+						"model": "PC817"
+					},
+					"x": 11,
+					"y": 6
+				},
+				{
+					"id": "571b75ff-7569-4351-9aa5-f870c9ec0b13",
+					"rotation": 90,
+					"type": "ams1117",
+					"values": {
+						"label": "U1",
+						"voltage": "3.3V"
+					},
+					"x": 9,
+					"y": 0
+				},
+				{
+					"id": "5e2e04b8-032e-4c6d-9356-c6431374951b",
+					"rotation": 90,
+					"type": "capacitor",
+					"values": {
+						"capacitorType": "electrolytic",
+						"value": "10µF"
+					},
+					"x": 7,
+					"y": 1
+				},
+				{
+					"id": "4e339192-341e-45fd-b49b-58d35c4d5bf1",
+					"rotation": 90,
+					"type": "diode",
+					"values": {
+						"label": "D1",
+						"model": "1N4148"
+					},
+					"x": 12,
+					"y": 5
+				},
+				{
+					"id": "5bbd3e77-3da6-4bdc-ab17-73acf46d6631",
+					"rotation": 90,
+					"type": "resistor",
+					"values": {
+						"band1": "red",
+						"band2": "red",
+						"band3": "black",
+						"tolerance": "brown",
+						"value": "1kΩ"
+					},
+					"x": 13,
+					"y": 5
+				},
+				{
+					"id": "790163ca-d6d7-4d40-b6da-ff6f05c848d9",
+					"rotation": 270,
+					"type": "capacitor",
+					"values": {
+						"capacitorType": "electrolytic",
+						"value": "1µF"
+					},
+					"x": 7,
+					"y": 6
+				},
+				{
+					"id": "eed1bd02-c67f-47d6-954b-75678ed2bb90",
+					"rotation": 90,
+					"type": "esp01",
+					"values": {
+						"label": "U1"
+					},
+					"x": 4,
+					"y": 1
+				},
+				{
+					"id": "8ba9396a-415a-41fe-ae7e-fc700339e0a5",
+					"rotation": 0,
+					"type": "female_header",
+					"values": {
+						"pins": "2"
+					},
+					"x": 12,
+					"y": 9
+				},
+				{
+					"id": "e327a4a7-6627-4579-a074-a1cbbff1ff70",
+					"rotation": 0,
+					"type": "female_header",
+					"values": {
+						"pins": "2"
+					},
+					"x": 12,
+					"y": 0
+				}
+			],
+			"rows": 10,
+			"wires": [
+				{
+					"color": "#222222",
+					"id": "35d494a1-ffd9-406a-b38c-685dab0084cb",
+					"source": {
+						"x": 7,
+						"y": 2
+					},
+					"target": {
+						"x": 9,
+						"y": 2
+					}
+				},
+				{
+					"color": "#222222",
+					"id": "ede76cd0-3241-4a3d-88f9-e2e6b9915c99",
+					"source": {
+						"x": 4,
+						"y": 2
+					},
+					"target": {
+						"x": 7,
+						"y": 2
+					}
+				},
+				{
+					"color": "#e03030",
+					"id": "ea916cf1-2522-4c50-a8c6-82f745d0ae1b",
+					"source": {
+						"x": 7,
+						"y": 1
+					},
+					"target": {
+						"x": 9,
+						"y": 1
+					}
+				},
+				{
+					"color": "#222222",
+					"id": "aba67989-54b0-4a23-ab3c-4ca4c9ed276e",
+					"source": {
+						"x": 7,
+						"y": 2
+					},
+					"target": {
+						"x": 7,
+						"y": 5
+					}
+				},
+				{
+					"color": "#222222",
+					"id": "38e7b74e-9677-4312-a0cc-cedfa38f514e",
+					"source": {
+						"x": 7,
+						"y": 5
+					},
+					"target": {
+						"x": 8,
+						"y": 5
+					}
+				},
+				{
+					"color": "#e03030",
+					"id": "1f45efb3-546c-4795-9211-488a1f9e19cb",
+					"source": {
+						"x": 1,
+						"y": 1
+					},
+					"target": {
+						"x": 3,
+						"y": 1
+					}
+				},
+				{
+					"color": "#e03030",
+					"id": "a4335ffa-6a7d-4610-87f9-409152ffa1d0",
+					"source": {
+						"x": 3,
+						"y": 1
+					},
+					"target": {
+						"x": 7,
+						"y": 1
+					}
+				},
+				{
+					"color": "#20c040",
+					"id": "fc912f88-8151-4570-8740-4413a861fabc",
+					"source": {
+						"x": 7,
+						"y": 6
+					},
+					"target": {
+						"x": 8,
+						"y": 6
+					}
+				},
+				{
+					"color": "#20c040",
+					"id": "0079837f-40ab-4e35-9ea4-24d9a9f9c690",
+					"source": {
+						"x": 3,
+						"y": 6
+					},
+					"target": {
+						"x": 7,
+						"y": 6
+					}
+				},
+				{
+					"color": "#20c040",
+					"id": "95a19115-c301-439a-884c-a756be94f96c",
+					"source": {
+						"x": 3,
+						"y": 2
+					},
+					"target": {
+						"x": 3,
+						"y": 6
+					}
+				},
+				{
+					"color": "#3060e0",
+					"id": "38562c05-c4b3-4fc2-b076-a81b6f20cbc4",
+					"source": {
+						"x": 11,
+						"y": 5
+					},
+					"target": {
+						"x": 12,
+						"y": 5
+					}
+				},
+				{
+					"color": "#3060e0",
+					"id": "5ec219f6-fe39-4a55-9672-eebcd1b8446e",
+					"source": {
+						"x": 12,
+						"y": 5
+					},
+					"target": {
+						"x": 13,
+						"y": 5
+					}
+				},
+				{
+					"color": "#e0c020",
+					"id": "33b45d81-346b-4ce1-9f0e-b9124923b56b",
+					"source": {
+						"x": 11,
+						"y": 6
+					},
+					"target": {
+						"x": 12,
+						"y": 6
+					}
+				},
+				{
+					"color": "#e0c020",
+					"id": "35cae76b-aefd-427c-b9be-bc2fe4059494",
+					"source": {
+						"x": 12,
+						"y": 6
+					},
+					"target": {
+						"x": 12,
+						"y": 9
+					}
+				},
+				{
+					"color": "#3060e0",
+					"id": "e948b527-b698-4f2f-ae7c-6c23d9138580",
+					"source": {
+						"x": 13,
+						"y": 8
+					},
+					"target": {
+						"x": 13,
+						"y": 9
+					}
+				},
+				{
+					"color": "#222222",
+					"id": "7c45fef7-321a-427f-bc03-7f3a70a298b6",
+					"source": {
+						"x": 9,
+						"y": 2
+					},
+					"target": {
+						"x": 13,
+						"y": 2
+					}
+				},
+				{
+					"color": "#222222",
+					"id": "5f12de10-7eb9-4b0c-83ec-22a9a909f564",
+					"source": {
+						"x": 13,
+						"y": 0
+					},
+					"target": {
+						"x": 13,
+						"y": 2
+					}
+				},
+				{
+					"color": "#e03030",
+					"id": "9efbc53c-6098-4f1c-a8e3-e584b6d74984",
+					"source": {
+						"x": 9,
+						"y": 0
+					},
+					"target": {
+						"x": 12,
+						"y": 0
+					}
 				}
 			]
 		}
