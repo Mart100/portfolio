@@ -36,12 +36,15 @@
 				<span class="text-xs font-bold tracking-[0.2em] text-white uppercase">MART_VE</span>
 			</a>
 
-			<div class="flex items-center gap-8">
+			<div class="flex items-center gap-4 lg:gap-8">
 				<div
-					class="hidden items-center gap-8 text-[10px] font-bold tracking-[0.2em] text-gray-400 uppercase md:flex"
+					class="hidden items-center gap-4 text-[10px] font-bold tracking-[0.2em] text-gray-400 uppercase md:flex lg:gap-8"
 				>
 					<a href="#work" onclick={handleAnchorClick} class="transition-colors hover:text-white"
 						>Work</a
+					>
+					<a href="#research" onclick={handleAnchorClick} class="transition-colors hover:text-white"
+						>Research</a
 					>
 					<a
 						href="#electronics"
@@ -133,6 +136,14 @@
 					>
 						<span class="h-1 w-1 rounded-full bg-emerald-500/50"></span>
 						Work
+					</a>
+					<a
+						href="#research"
+						onclick={handleAnchorClick}
+						class="flex items-center gap-4 text-sm font-bold tracking-[0.2em] text-gray-400 uppercase transition-colors hover:text-emerald-400"
+					>
+						<span class="h-1 w-1 rounded-full bg-emerald-500/50"></span>
+						Research
 					</a>
 					<a
 						href="#electronics"
